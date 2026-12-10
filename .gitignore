@@ -1,0 +1,3 @@
+.supabase-token
+.env.local
+node_modules/
