@@ -1,0 +1,12 @@
+[submodule "user-app"]
+	path = user-app
+	url = https://github.com/Taleb2030/rimex-app.git
+	branch = main
+[submodule "committee-site"]
+	path = committee-site
+	url = https://github.com/Taleb2030/staff_Hawelly.git
+	branch = main
+[submodule "user-site"]
+	path = user-site
+	url = https://github.com/Taleb2030/Hawelly.git
+	branch = main
